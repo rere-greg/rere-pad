@@ -16,6 +16,7 @@ Case:
 -
  <img width="1472" height="877" alt="image" src="https://github.com/user-attachments/assets/c7c15f85-efb5-44b8-89d1-8566360a5fe9" />
 It´s holded together with 4 M3 heatinserts that i will provide myself. 
+<img width="1425" height="962" alt="Screenshot 2026-12-17 181759" src="https://github.com/user-attachments/assets/8bb0aa9c-75cb-4049-8aea-11177cabfee9" />
 
 -----
 BOM: 
