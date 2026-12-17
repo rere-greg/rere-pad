@@ -17,10 +17,10 @@ Case:
  <img width="1472" height="877" alt="image" src="https://github.com/user-attachments/assets/c7c15f85-efb5-44b8-89d1-8566360a5fe9" />
 It´s holded together with 4 M3 heatinserts that i will provide myself. 
 
--
+
 BOM: 
 
-- 
+
 
 - 1x Seeed Studio XIAO RP2040
 - 4x Cherry MX compatible switches
