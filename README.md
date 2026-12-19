@@ -4,9 +4,11 @@ RerePad!
 <img width="1802" height="986" alt="shell-with-pcb" src="https://github.com/user-attachments/assets/4519bd25-906b-4d62-af5d-c370393bea7c" />
 
 
-RerePad is a 4 key macropad with an oled display and 2 leds. It uses QMK firmware. 
-It can change tracks, stop and play. The Oled-Display shows an cat with the tag RerePad. 
-It´s made to make playing music on my PC more easy. 
+RerePad is a 4-key macropad with an OLED display and 2 LEDs. It uses QMK firmware. 
+It can change tracks, stop, and play. The OLED display shows a cat with the tag RerePad. 
+It´s made to make playing music on my PC easier. 
+
+
 -
 Schematic and PCB:
 -
